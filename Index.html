@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kankshitha ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to bottom,#fff1f5,#ffe6f0,#fff9fb);
+    overflow:hidden;
+    text-align:center;
+    color:#6b2b3b;
+}
+
+/* Slide styling */
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    opacity:0;
+    transition:1.2s;
+    padding:20px;
+}
+
+.active{
+    opacity:1;
+}
+
+/* Photo frame */
+.frame{
+    background:white;
+    padding:15px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,0,0,0.1);
+}
+
+.frame img{
+    width:260px;
+    border-radius:15px;
+}
+
+/* Text */
+.quote{
+    margin-top:20px;
+    font-size:22px;
+    max-width:80%;
+}
+
+.letter{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 0 25px rgba(0,0,0,0.1);
+    max-width:700px;
+    line-height:1.8;
+    font-size:20px;
+}
+</style>
+</head>
+
+<body onclick="nextSlide()">
+
+<audio id="music" src="song.mp3" loop></audio>
+
+<!-- INTRO -->
+<div class="slide active">
+    <div class="letter">
+        <h1>My Dearest Kankshitha ❤️</h1>
+        <p>
+        You didn’t just enter my life…  
+        you became the reason it feels beautiful.  
+        Every day with you feels warmer, brighter, and full of meaning.  
+        Tap anywhere and walk through my heart.
+        </p>
+    </div>
+</div>
+
+<!-- PIC 1 -->
+<div class="slide">
+    <div class="frame">
+        <img src="pic1.jpg">
+    </div>
+    <div class="quote">Your smile is the place where my worries disappear.</div>
+</div>
+
+<!-- PIC 2 -->
+<div class="slide">
+    <div class="frame">
+        <img src="pic2.jpg">
+    </div>
+    <div class="quote">With you, even ordinary moments feel magical.</div>
+</div>
+
+<!-- PIC 3 -->
+<div class="slide">
+    <div class="frame">
+        <img src="pic3.jpg">
+    </div>
+    <div class="quote">You are the calm in every storm of my life.</div>
+</div>
+
+<!-- PIC 4 -->
+<div class="slide">
+    <div class="frame">
+        <img src="pic4.jpg">
+    </div>
+    <div class="quote">Loving you is the easiest thing my heart has ever done.</div>
+</div>
+
+<!-- PIC 5 -->
+<div class="slide">
+    <div class="frame">
+        <img src="pic5.jpg">
+    </div>
+    <div class="quote">You are not just my love… you are my home.</div>
+</div>
+
+<!-- LOVE LETTER -->
+<div class="slide">
+    <div class="letter">
+        <h1>Why You Are The One</h1>
+        <p>
+        You understand me in ways no one ever could.  
+        You bring peace when my mind is restless.  
+        Your presence makes even the hardest days feel lighter.  
+        You are my comfort, my strength, and my happiest place.  
+        With you, I don’t just feel loved… I feel complete.
+        </p>
+    </div>
+</div>
+
+<!-- FINAL -->
+<div class="slide">
+    <div class="letter">
+        <h1>Happy Valentine's Day ❤️</h1>
+        <p>
+        No matter where life takes us,  
+        my heart will always choose you.  
+        Today, tomorrow, and forever.
+        </p>
+        <h2>Kishan ❤️ Kankshitha</h2>
+    </div>
+</div>
+
+<script>
+let slides = document.querySelectorAll(".slide");
+let current = 0;
+let music = document.getElementById("music");
+
+function nextSlide(){
+    if(current === 0){
+        music.play();
+    }
+
+    slides[current].classList.remove("active");
+    current++;
+
+    if(current >= slides.length) current = slides.length - 1;
+
+    slides[current].classList.add("active");
+}
+</script>
+
+</body>
+</html>
